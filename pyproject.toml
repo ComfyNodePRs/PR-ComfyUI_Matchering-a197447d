@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-matchering"
+description = "A Matchering audio mastering/matching node for ComfyUI."
+version = "1.0.0"
+license = {file = "LICENSE"}
+authors = [{name = "marduk191"}]
+dependencies = ["soundfile>=0.11.0", "resampy>=0.4.2", "statsmodels>=0.13.2"]
+
+[project.urls]
+Repository = "https://github.com/marduk191/ComfyUI_Matchering"
+
+[tool.comfy]
+PublisherId = "marduk191"
+DisplayName = "ComfyUI_Matchering"
+Icon = ""
